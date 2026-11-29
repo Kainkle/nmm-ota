@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-11-29T07:48:17Z",
+  "generated": "2026-11-29T16:21:45Z",
   "apps": [
     {
       "package": "io.gh.reisxd.tizentube.cobalt",
@@ -36,51 +36,52 @@
     },
     {
       "package": "com.newmillennium.home",
-      "versionCode": 55,
-      "versionName": "2.4.3",
-      "apkUrl": "https://github.com/Kainkle/nmm-ota/releases/download/home-v55/home.apk",
-      "sha256": "3b4068ad956333a8176208ad50c053a339be9c89dd5293787de1ca9ee4ccc88c",
+      "versionCode": 62,
+      "versionName": "2.4.4",
+      "apkUrl": "https://github.com/Kainkle/nmm-ota/releases/download/home-v62/home.apk",
+      "sha256": "ef3b2bf11fcf725bafb9fe9cf75b2f89382d3629710dfac97dfbeaeb0a2277b1",
       "forceUpdate": false
     },
     {
       "package": "com.newmillennium.movies",
-      "versionCode": 32,
-      "versionName": "2.2.3",
-      "apkUrl": "https://github.com/Kainkle/nmm-ota/releases/download/movies-v32/movies.apk",
-      "sha256": "a22749d09fda548015c921dde58f8f43e9c5084da274e2c31396a5a823dd7d9a",
+      "versionCode": 35,
+      "versionName": "2.2.4",
+      "apkUrl": "https://github.com/Kainkle/nmm-ota/releases/download/movies-v35/movies.apk",
+      "sha256": "c0c31a18e0c9a4895c70baff2a638f1114873ca415b4a9386e029419ae3fb1f3",
       "forceUpdate": false
     },
     {
       "package": "com.newmillennium.anime",
-      "versionCode": 24,
-      "versionName": "2.2.2",
-      "apkUrl": "https://github.com/Kainkle/nmm-ota/releases/download/anime-v24/anime.apk",
-      "sha256": "2dcc2a6ecb64e4dcb05dff995f08a4ad95c5685a9c9a56204dcfc1a5ef0b04fa",
+      "versionCode": 27,
+      "versionName": "2.2.3",
+      "apkUrl": "https://github.com/Kainkle/nmm-ota/releases/download/anime-v27/anime.apk",
+      "sha256": "3f791c6e7a3d3da1a01c3cfe286ff53ea7e2d9120949108e8ff0d3d6e8b1fcb7",
       "forceUpdate": false
     },
     {
       "package": "com.newmillennium.tiktok",
-      "versionCode": 1,
+      "versionCode": 2,
       "versionName": "0.1.0",
-      "apkUrl": "https://github.com/Kainkle/nmm-ota/releases/download/tiktok-v1/tiktok.apk",
-      "sha256": "26703ae6daa0dc30a08d72d4af82b35f0060c126ff1c16c40f726528817e9e9a",
+      "apkUrl": "https://github.com/Kainkle/nmm-ota/releases/download/tiktok-v2/tiktok.apk",
+      "sha256": "5b50bbacb4b1c8f12295349ccc37dd5a22fad49e7b3275f52e82e16fa8e987ba",
       "forceUpdate": false
     },
     {
       "package": "com.newmillennium.twitch",
-      "versionCode": 1,
+      "versionCode": 4,
       "versionName": "0.1.0",
-      "apkUrl": "https://github.com/Kainkle/nmm-ota/releases/download/twitch-v1/twitch.apk",
-      "sha256": "a0ea0343b99b36e3e536d87eb127eea112e1593969c812dfc638316a288f07a4",
+      "apkUrl": "https://github.com/Kainkle/nmm-ota/releases/download/twitch-v4/twitch.apk",
+      "sha256": "36eeead71c0fe111fcae60f5a5626a585a07e68a26404a2cf2c1dc7db953d783",
       "forceUpdate": false
     }
   ],
   "release": {
     "notes": [
-      "Search finds what you type or say, even misspelled",
-      "TikTok and Twitch on the home screen",
+      "Voice search answers questions and shows choices",
+      "Bigger cards and rows that keep going",
+      "My Media: your YouTube and Twitch on the home screen",
       "Fixes behind the scenes"
     ],
-    "required": false
+    "required": true
   }
 }
