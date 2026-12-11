@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-10T22:56:31Z",
+  "generated": "2026-12-11T02:43:18Z",
   "apps": [
     {
       "package": "io.gh.reisxd.tizentube.cobalt",
@@ -44,18 +44,18 @@
     },
     {
       "package": "com.newmillennium.movies",
-      "versionCode": 37,
-      "versionName": "2.3.1",
-      "apkUrl": "https://github.com/Kainkle/nmm-ota/releases/download/movies-v37/movies.apk",
-      "sha256": "acb43bb2e17fdb4f268540d7a4b54475692e7d2a0c23cadf001f65353aff84ec",
+      "versionCode": 38,
+      "versionName": "2.3.2",
+      "apkUrl": "https://github.com/Kainkle/nmm-ota/releases/download/movies-v38/movies.apk",
+      "sha256": "1921f55c5d996b129df401ef01307f3c91d26376c394b8729ce7a238db88e8d2",
       "forceUpdate": false
     },
     {
       "package": "com.newmillennium.anime",
-      "versionCode": 29,
-      "versionName": "2.3.1",
-      "apkUrl": "https://github.com/Kainkle/nmm-ota/releases/download/anime-v29/anime.apk",
-      "sha256": "04c43f705e7f3ebd2e1060c112ffbeb9b2c1349e0a3a2bcb00589ca8a4081b93",
+      "versionCode": 31,
+      "versionName": "2.3.3",
+      "apkUrl": "https://github.com/Kainkle/nmm-ota/releases/download/anime-v31/anime.apk",
+      "sha256": "813e95284ae963d12a4d20f4bc472f281208fbf5a7ba25c93a67d752873c732f",
       "forceUpdate": false
     },
     {
@@ -77,10 +77,10 @@
   ],
   "release": {
     "notes": [
-      "Cleaner player Options: nothing cut off",
-      "Faster menus and instant seeking",
-      "More sources for films and shows",
-      "New TikTok and Twitch, plus fixes"
+      "Anime plays again, with English subtitles",
+      "Black bars around wide films",
+      "Cleaner player Options",
+      "Faster menus and more sources"
     ],
     "required": true
   }
